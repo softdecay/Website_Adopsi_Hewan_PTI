@@ -1,7 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  /* ========================================================================
-     1. EFEK NAVBAR SAAT SCROLL & ACTIVE LINK (SCROLLSPY)
-     ======================================================================== */
   const navbar = document.getElementById("navbar");
   const backToTopBtn = document.getElementById("back-to-top");
   const sections = document.querySelectorAll("section[id]");
